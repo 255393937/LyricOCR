@@ -341,5 +341,3 @@ ratio = original.shape[1] / float(image.shape[1])
 5. **Tesseract** —— 用 `chi_sim+eng` 和 `psm 6` 识别整块中文文本。
 
 真正决定成败的是第 3 步和第 4 步：几何矫正决定“字有没有被拉正”，二值化决定“字边缘干不干净”。Tesseract 本身对这两件事相当敏感，前端把图处理好了，识别质量会差一个档次。
-
-> AI生成
